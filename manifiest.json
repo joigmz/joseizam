@@ -1,11 +1,11 @@
 {
     "Profile":{
         "Name":"José Ignacio Izam Montt",
-        "Title":"Ingeniero de Datos Senior",
-        "Description":"Soy Ingeniero civil industrial con mención TI de la Universidad Adolfo Ibáñez, he trabajado como Ingeniero de Datos (GetJusto, Rindegastos y MachBank) liderando proyectos ambiciosos de datos en la nube de AWS, velando por cumplir los más altos estándares de calidad, seguridad y plazos definidos para los proyectos.",
+        "Title":"GenAI Engineer",
+        "Description":"Ingeniero civil industrial con mención TI de la Universidad Adolfo Ibáñez, he trabajado como Ingeniero de Datos y me he transformado en líder de proyectos de inteligencia artificial. (GetJusto, Rindegastos, Machbank y Bci) he logrado cumplir los objetivos del negocio que se han propuesto en cada uno de mis puestos, generando valor mediante la implementación de procesos de datos e inteligencia artificial.",
         "Location":"Santiago, Chile",
         "Email":"jose.izam99@gmail.com",
-        "ProfileIMG":"static/img/1622608198300.jpeg"
+        "ProfileIMG":"static/img/3AA1D6CE-AA3D-46E0-B0BD-0EDDA8BD53E8.PNG"
     },
     "Social": {
         "Linkedin":{
@@ -33,8 +33,13 @@
             "Subtitle" : null,
             "block" : [
                 {
+                    "Title":"GenAI Engineer - BCI (Área Data Analytics)",
+                    "Duration":"2026/09 - Actualidad · Híbrido, Santiago, Chile",
+                    "Description":"Implementación de CRM Agéntico para automatizar procesos de creación de campañas en salesforce marketing cloud."
+                },
+                {
                     "Title":"Ingeniero de Datos Senior - MachBank de BCI (Área Data Analytics)",
-                    "Duration":"2025/06 - Actualidad · Híbrido, Santiago, Chile",
+                    "Duration":"2025/06 - 2026/09 · Híbrido, Santiago, Chile",
                     "Description":"Implementación de agentes de IA en el bot atencional de MACHBANK, atendiendo a miles de clientes de forma automática y aumentando el CSAT en más de un 30%. Se integraron diversos sistemas del banco al agente a través de servicios y se desarrolló su creación de forma agéntica utilizando LangGraph y LangChain. Participación activa con stakeholders, contribuyendo a la toma de decisiones para mejorar la experiencia de cliente. Soporte a DAGs de Airflow para servicio de búsqueda construido con OpenSearch."
                 },
                 {

@@ -79,7 +79,7 @@ function createBlock(block) {
     divInner.classList.add("grid");
     pJobTitle.classList.add("text-neutral-700", "font-medium");
     spanDate.classList.add("text-neutral-600", "text-xs");
-    pDescription.classList.add("text-sm");
+    pDescription.classList.add("text-sm", "my-2");
     
     if (block.URL) {
         url.classList.add("hover:text-indigo-500","w-fit")
